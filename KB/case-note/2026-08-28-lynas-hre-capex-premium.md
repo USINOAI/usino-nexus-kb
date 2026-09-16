@@ -11,3 +11,10 @@
 - What everyone misses: The obvious read is "deal fell through, bearish." The real signal is that someone was pricing Lynas as a strategic asset in 2026, right around the "profit miss" headlines and mid a CEO search — and the market isn't pricing a renewed control premium either way (flat reaction).
 - My read: Doesn't change the core call — Lynas is still the cleanest ex-China HRE proxy, capex-premium thesis unaffected. Adds a softer catalyst: a resurfaced approach once the new CEO is named would be a real re-rating event. Still long LYC.AX.
 - Watch: Unchanged — Lynas's next quarterly production/cost report (~late Oct 2026), check-by 2026-10-31. Added: new CEO announcement, and whether takeover interest resumes once one's named.
+
+## UPDATE — 2026-09-17
+- Event: Multiple outlets (Reuters follow-up via SeekingAlpha, Australian Mining, others) now report the 2026 takeover talks Lynas disclosed on 09-02 were with MP Materials specifically — confirmed but "not ongoing." This is a new identification, not a new approach; the original 09-02 disclosure didn't name a suitor.
+- Market reaction: Could not verify a clean Sept 16/17 ASX close for LYC.AX — sources returned only stale or conflicting prices. Not stating a number rather than guessing. Last verified level stays 09-02's A$15.45 (-4.7% vs the A$16.21 entry).
+- What everyone misses: This isn't a new catalyst — it's confirmation that the entity most likely to close the ex-China HRE supply gap already tried to buy the other, and dropped it. That silence between the two anchor names outside China is itself informative for the "de-China premium is structural, not one-off" thesis.
+- My read: No change to the core call. Still long LYC.AX as the cleanest ex-China HRE proxy. This closes the "who was it" question the 09-02 update left open — doesn't add a new catalyst, so the watch item stays the CEO announcement, not this.
+- Watch: Unchanged — Lynas's next quarterly production/cost report (~late Oct 2026), check-by 2026-10-31. New CEO naming and whether MP-Lynas talks resume once one's in place.
